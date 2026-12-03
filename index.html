@@ -3,18 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>مركز أبو زريق | الروابط الرسمية</title>
+    <title>مركز أبوزريق | الروابط الرسمية</title>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
     <style>
         :root {
-            --bg-dark: #0b0f19;
+            --bg-dark: #0a0709;
             --card-bg: rgba(255, 255, 255, 0.04);
-            --card-border: rgba(255, 255, 255, 0.09);
-            --gold-gradient: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);
+            --card-border: rgba(245, 194, 86, 0.18);
+            --gold-main: #f5c256;
+            --gold-deep: #d97706;
+            --pink-accent: #ec4899;
+            --pink-glow: rgba(236, 72, 153, 0.22);
+            --gold-glow: rgba(245, 194, 86, 0.22);
             --text-main: #ffffff;
-            --text-muted: #94a3b8;
+            --text-muted: #cbd5e1;
         }
 
         * {
@@ -27,8 +31,9 @@
         body {
             background-color: var(--bg-dark);
             background-image: 
-                radial-gradient(circle at 15% 15%, rgba(245, 158, 11, 0.12) 0%, transparent 40%),
-                radial-gradient(circle at 85% 85%, rgba(234, 88, 12, 0.12) 0%, transparent 40%);
+                radial-gradient(circle at 15% 15%, rgba(236, 72, 153, 0.16) 0%, transparent 45%),
+                radial-gradient(circle at 85% 85%, rgba(245, 194, 86, 0.14) 0%, transparent 45%),
+                radial-gradient(circle at 50% 50%, rgba(131, 24, 67, 0.12) 0%, transparent 65%);
             color: var(--text-main);
             min-height: 100vh;
             display: flex;
@@ -41,8 +46,10 @@
         .welcome-splash {
             position: fixed;
             inset: 0;
-            background: #0b0f19;
-            background-image: radial-gradient(circle at center, rgba(245, 158, 11, 0.15) 0%, transparent 60%);
+            background: #0a0709;
+            background-image: 
+                radial-gradient(circle at center, rgba(236, 72, 153, 0.18) 0%, transparent 55%),
+                radial-gradient(circle at 50% 35%, rgba(245, 194, 86, 0.15) 0%, transparent 60%);
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -58,28 +65,28 @@
         }
 
         .splash-logo {
-            width: 110px;
-            height: 110px;
+            width: 118px;
+            height: 118px;
             border-radius: 50%;
             object-fit: cover;
-            border: 3px solid #f59e0b;
-            box-shadow: 0 0 35px rgba(245, 158, 11, 0.45);
+            border: 3px solid var(--gold-main);
+            box-shadow: 0 0 30px rgba(245, 194, 86, 0.45), 0 0 55px rgba(236, 72, 153, 0.35);
             margin-bottom: 18px;
-            background-color: #1e293b;
+            background-color: #161014;
             animation: pulseScale 1.4s ease-in-out infinite alternate;
         }
 
         .splash-title {
-            font-size: 34px;
+            font-size: 35px;
             font-weight: 900;
-            background: linear-gradient(to right, #ffffff, #fbbf24, #f97316);
+            background: linear-gradient(to left, #fff7ed, #fcd34d, #f472b6);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             letter-spacing: 0.5px;
         }
 
         .splash-sub {
-            color: var(--text-muted);
+            color: #fbcfe8;
             font-size: 15px;
             margin-top: 6px;
         }
@@ -88,19 +95,19 @@
         .loading-bar-container {
             width: 220px;
             height: 6px;
-            background: rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.08);
             border-radius: 999px;
             overflow: hidden;
             margin-top: 22px;
-            border: 1px solid rgba(245, 158, 11, 0.25);
+            border: 1px solid rgba(245, 194, 86, 0.3);
         }
 
         .loading-bar-fill {
             height: 100%;
             width: 0%;
-            background: linear-gradient(90deg, #f59e0b, #fbbf24, #ea580c);
+            background: linear-gradient(90deg, #ec4899, #f5c256, #fbbf24);
             border-radius: 999px;
-            box-shadow: 0 0 12px rgba(245, 158, 11, 0.6);
+            box-shadow: 0 0 14px rgba(236, 72, 153, 0.7);
             animation: loadProgress 2.2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
         }
 
@@ -117,40 +124,41 @@
         .container {
             width: 100%;
             max-width: 440px;
-            background: rgba(17, 24, 39, 0.75);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid var(--card-border);
+            background: rgba(18, 12, 17, 0.82);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(245, 194, 86, 0.22);
             border-radius: 28px;
             padding: 35px 24px;
-            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+            box-shadow: 0 25px 55px -12px rgba(0, 0, 0, 0.75), 0 0 40px rgba(236, 72, 153, 0.1);
             text-align: center;
         }
 
         .brand-logo-img {
-            width: 110px;
-            height: 110px;
+            width: 115px;
+            height: 115px;
             margin: 0 auto 15px;
             border-radius: 50%;
             object-fit: cover;
             display: block;
-            border: 3px solid #f59e0b;
-            box-shadow: 0 10px 25px rgba(245, 158, 11, 0.35);
-            background-color: #1e293b;
+            border: 3px solid var(--gold-main);
+            box-shadow: 0 10px 28px rgba(245, 194, 86, 0.35), 0 0 25px rgba(236, 72, 153, 0.28);
+            background-color: #161014;
         }
 
         .brand-title {
-            font-size: 32px;
+            font-size: 33px;
             font-weight: 900;
-            background: linear-gradient(to right, #ffffff, #fbbf24, #f97316);
+            background: linear-gradient(to left, #ffffff, #fcd34d, #f472b6);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             margin-bottom: 6px;
         }
 
         .brand-subtitle {
-            color: var(--text-muted);
+            color: #f9a8d4;
             font-size: 14px;
+            font-weight: 600;
             margin-bottom: 26px;
         }
 
@@ -165,8 +173,8 @@
             align-items: center;
             justify-content: space-between;
             padding: 14px 18px;
-            background: var(--card-bg);
-            border: 1px solid var(--card-border);
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.05), rgba(236, 72, 153, 0.04));
+            border: 1px solid rgba(245, 194, 86, 0.16);
             border-radius: 16px;
             color: var(--text-main);
             text-decoration: none;
@@ -179,9 +187,9 @@
 
         .link-btn:hover {
             transform: translateY(-3px);
-            background: rgba(255, 255, 255, 0.08);
-            border-color: rgba(255, 255, 255, 0.2);
-            box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.4);
+            background: linear-gradient(145deg, rgba(245, 194, 86, 0.12), rgba(236, 72, 153, 0.12));
+            border-color: var(--gold-main);
+            box-shadow: 0 10px 24px -5px rgba(236, 72, 153, 0.25);
         }
 
         .btn-content {
@@ -199,7 +207,7 @@
         .btn-subtext {
             font-size: 12px;
             font-weight: 600;
-            color: var(--text-muted);
+            color: #fcd34d;
             direction: ltr;
             text-align: right;
         }
@@ -215,27 +223,27 @@
             flex-shrink: 0;
         }
 
-        .wa-group .icon-box { background: rgba(16, 185, 129, 0.15); color: #10b981; }
-        .wa-group:hover { border-color: #10b981; }
+        .wa-group .icon-box { background: rgba(16, 185, 129, 0.16); color: #34d399; }
+        .wa-group:hover { border-color: #34d399; }
 
-        .wa-direct .icon-box { background: rgba(37, 211, 102, 0.15); color: #25d366; }
-        .wa-direct:hover { border-color: #25d366; }
+        .wa-direct .icon-box { background: rgba(245, 194, 86, 0.16); color: #fcd34d; }
+        .wa-direct:hover { border-color: #fcd34d; }
 
-        .insta .icon-box { background: rgba(225, 48, 108, 0.15); color: #e1306c; }
-        .insta:hover { border-color: #e1306c; }
+        .insta .icon-box { background: rgba(236, 72, 153, 0.18); color: #f472b6; }
+        .insta:hover { border-color: #f472b6; }
 
-        .fb .icon-box { background: rgba(24, 119, 242, 0.15); color: #1877f2; }
-        .fb:hover { border-color: #1877f2; }
+        .fb .icon-box { background: rgba(59, 130, 246, 0.16); color: #60a5fa; }
+        .fb:hover { border-color: #60a5fa; }
 
         .arrow-icon {
-            color: var(--text-muted);
+            color: #f9a8d4;
             font-size: 14px;
             transition: transform 0.3s ease;
         }
 
         .link-btn:hover .arrow-icon {
             transform: translateX(-4px);
-            color: #fff;
+            color: #fcd34d;
         }
 
         .section-divider {
@@ -243,7 +251,7 @@
             align-items: center;
             gap: 10px;
             margin: 6px 0 2px;
-            color: #fbbf24;
+            color: #fcd34d;
             font-size: 13px;
             font-weight: 700;
         }
@@ -253,14 +261,14 @@
             content: "";
             flex: 1;
             height: 1px;
-            background: rgba(245, 158, 11, 0.22);
+            background: linear-gradient(90deg, transparent, rgba(236, 72, 153, 0.45), rgba(245, 194, 86, 0.45), transparent);
         }
 
         /* Sham Cash Section */
         .shamcash-card {
             margin-top: 22px;
-            background: linear-gradient(145deg, rgba(30, 58, 138, 0.25), rgba(16, 185, 129, 0.12));
-            border: 1px solid rgba(56, 189, 248, 0.25);
+            background: linear-gradient(145deg, rgba(236, 72, 153, 0.14), rgba(245, 194, 86, 0.1));
+            border: 1px solid rgba(245, 194, 86, 0.28);
             border-radius: 20px;
             padding: 18px;
             text-align: center;
@@ -273,20 +281,20 @@
             gap: 8px;
             font-weight: 700;
             font-size: 16px;
-            color: #38bdf8;
+            color: #fcd34d;
             margin-bottom: 4px;
         }
 
         .sc-name {
             font-size: 14px;
-            color: #e2e8f0;
+            color: #fce7f3;
             font-weight: 600;
             margin-bottom: 12px;
         }
 
         .sc-code-box {
-            background: rgba(0, 0, 0, 0.4);
-            border: 1px dashed rgba(255, 255, 255, 0.2);
+            background: rgba(10, 7, 9, 0.55);
+            border: 1px dashed rgba(245, 194, 86, 0.35);
             border-radius: 12px;
             padding: 10px 12px;
             display: flex;
@@ -299,7 +307,7 @@
         .sc-code {
             font-family: monospace;
             font-size: 12px;
-            color: #cbd5e1;
+            color: #f3e8ff;
             overflow: hidden;
             text-overflow: ellipsis;
             white-space: nowrap;
@@ -307,7 +315,7 @@
         }
 
         .copy-btn {
-            background: #0284c7;
+            background: linear-gradient(135deg, #ec4899 0%, #db2777 100%);
             color: #fff;
             border: none;
             padding: 7px 14px;
@@ -318,12 +326,12 @@
             display: flex;
             align-items: center;
             gap: 6px;
-            transition: background 0.2s;
+            transition: opacity 0.2s;
             flex-shrink: 0;
         }
 
-        .copy-btn:hover { background: #0369a1; }
-        .copy-btn.copied { background: #10b981; }
+        .copy-btn:hover { opacity: 0.9; }
+        .copy-btn.copied { background: linear-gradient(135deg, #10b981 0%, #059669 100%); }
 
         .qr-actions {
             display: flex;
@@ -342,27 +350,27 @@
             justify-content: center;
             gap: 7px;
             transition: all 0.2s;
-            border: 1px solid rgba(56, 189, 248, 0.3);
+            border: 1px solid rgba(245, 194, 86, 0.35);
         }
 
         .btn-show-qr {
-            background: rgba(56, 189, 248, 0.15);
-            color: #7dd3fc;
+            background: rgba(236, 72, 153, 0.18);
+            color: #fbcfe8;
         }
-        .btn-show-qr:hover { background: rgba(56, 189, 248, 0.25); color: #fff; }
+        .btn-show-qr:hover { background: rgba(236, 72, 153, 0.3); color: #fff; }
 
         .btn-download-qr {
-            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
-            color: #fff;
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+            color: #0a0709;
             border: none;
         }
-        .btn-download-qr:hover { opacity: 0.9; transform: translateY(-1px); }
+        .btn-download-qr:hover { opacity: 0.92; transform: translateY(-1px); }
 
         /* QR Modal Popup */
         .modal-overlay {
             position: fixed;
             top: 0; left: 0; right: 0; bottom: 0;
-            background: rgba(0, 0, 0, 0.8);
+            background: rgba(10, 7, 9, 0.85);
             backdrop-filter: blur(8px);
             display: none;
             justify-content: center;
@@ -374,8 +382,8 @@
         .modal-overlay.active { display: flex; }
 
         .modal-box {
-            background: #1e293b;
-            border: 1px solid rgba(255, 255, 255, 0.15);
+            background: #181117;
+            border: 1px solid rgba(245, 194, 86, 0.35);
             border-radius: 24px;
             padding: 25px;
             max-width: 340px;
@@ -394,9 +402,9 @@
             position: absolute;
             top: 15px;
             left: 15px;
-            background: rgba(255, 255, 255, 0.1);
+            background: rgba(236, 72, 153, 0.2);
             border: none;
-            color: #fff;
+            color: #fbcfe8;
             width: 32px;
             height: 32px;
             border-radius: 50%;
@@ -410,20 +418,20 @@
             border-radius: 18px;
             display: inline-block;
             margin: 15px 0;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 10px 25px rgba(236, 72, 153, 0.25);
         }
 
         .modal-name {
             font-size: 15px;
             font-weight: 700;
-            color: #fff;
+            color: #fcd34d;
             margin-bottom: 4px;
         }
 
         .modal-id {
             font-family: monospace;
             font-size: 11px;
-            color: #94a3b8;
+            color: #f9a8d4;
             margin-bottom: 16px;
             word-break: break-all;
         }
@@ -431,7 +439,7 @@
         .footer {
             margin-top: 25px;
             font-size: 12px;
-            color: #64748b;
+            color: #9d7a8c;
         }
     </style>
 </head>
@@ -439,18 +447,18 @@
 
     <!-- شاشة الترحيب -->
     <div class="welcome-splash" id="welcomeSplash">
-        <img src="zrek.jpg" alt="شعار مركز أبو زريق" class="splash-logo">
-        <div class="splash-title">مركز أبو زريق</div>
-        <div class="splash-sub">أهلاً وسهلاً بكم</div>
+        <img src="zrek.jpg" alt="شعار مركز أبوزريق" class="splash-logo">
+        <div class="splash-title">مركز أبوزريق</div>
+        <div class="splash-sub">كل ما تحتاجونه من جمال وأناقة</div>
         <div class="loading-bar-container">
             <div class="loading-bar-fill"></div>
         </div>
     </div>
 
     <div class="container">
-        <img src="zrek.jpg" alt="شعار مركز أبو زريق" class="brand-logo-img">
-        <h1 class="brand-title">مركز أبو زريق</h1>
-        <p class="brand-subtitle">أهلاً بكم في المنصة الرسمية لمركز أبو زريق</p>
+        <img src="zrek.jpg" alt="شعار مركز أبوزريق" class="brand-logo-img">
+        <h1 class="brand-title">مركز أبوزريق</h1>
+        <p class="brand-subtitle">مكياجات • عطورات • هدايا • إكسسوارات</p>
 
         <div class="links-list">
             <!-- 1. مجموعة واتساب -->
@@ -483,7 +491,7 @@
             <div class="section-divider">التواصل المباشر على الخاص</div>
 
             <!-- 4. واتساب خاص 1 -->
-            <a href="https://wa.me/963982106891?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%88%D8%B1%D8%AD%D9%85%D8%A9%20%D8%A7%D9%84%D9%84%D9%87%D8%8C%20%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A8%D9%83%D9%85%20%D9%81%D9%8A%20%D9%85%D8%B1%D9%83%D8%B2%20%D8%A3%D8%A8%D9%88%20%D8%B2%D8%B1%D9%8A%D9%82.%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86..." target="_blank" class="link-btn wa-direct">
+            <a href="https://wa.me/963982106891?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%88%D8%B1%D8%AD%D9%85%D8%A9%20%D8%A7%D9%84%D9%84%D9%87%D8%8C%20%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A8%D9%83%D9%85%20%D9%81%D9%8A%20%D9%85%D8%B1%D9%83%D8%B2%20%D8%A3%D8%A8%D9%88%D8%B2%D8%B1%D9%8A%D9%82.%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86..." target="_blank" class="link-btn wa-direct">
                 <div class="btn-content">
                     <div class="icon-box"><i class="fab fa-whatsapp"></i></div>
                     <div class="btn-text-group">
@@ -495,7 +503,7 @@
             </a>
 
             <!-- 5. واتساب خاص 2 -->
-            <a href="https://wa.me/963957338968?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%88%D8%B1%D8%AD%D9%85%D8%A9%20%D8%A7%D9%84%D9%84%D9%87%D8%8C%20%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A8%D9%83%D9%85%20%D9%81%D9%8A%20%D9%85%D8%B1%D9%83%D8%B2%20%D8%A3%D8%A8%D9%88%20%D8%B2%D8%B1%D9%8A%D9%82.%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86..." target="_blank" class="link-btn wa-direct">
+            <a href="https://wa.me/963957338968?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%88%D8%B1%D8%AD%D9%85%D8%A9%20%D8%A7%D9%84%D9%84%D9%87%D8%8C%20%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A8%D9%83%D9%85%20%D9%81%D9%8A%20%D9%85%D8%B1%D9%83%D8%B2%20%D8%A3%D8%A8%D9%88%D8%B2%D8%B1%D9%8A%D9%82.%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86..." target="_blank" class="link-btn wa-direct">
                 <div class="btn-content">
                     <div class="icon-box"><i class="fab fa-whatsapp"></i></div>
                     <div class="btn-text-group">
@@ -538,7 +546,7 @@
         </div>
 
         <div class="footer">
-            جميع الحقوق محفوظة © مركز أبو زريق
+            جميع الحقوق محفوظة © مركز أبوزريق
         </div>
     </div>
 
@@ -546,7 +554,7 @@
     <div class="modal-overlay" id="qrModal" onclick="closeQrModal(event)">
         <div class="modal-box" onclick="event.stopPropagation()">
             <button class="close-modal" onclick="closeQrModal(event)"><i class="fas fa-times"></i></button>
-            <div style="color: #38bdf8; font-weight: 700; font-size: 16px;">باركود شام كاش</div>
+            <div style="color: #fcd34d; font-weight: 700; font-size: 16px;">باركود شام كاش</div>
             
             <div class="qr-wrapper" id="qrcodeContainer"></div>
             
